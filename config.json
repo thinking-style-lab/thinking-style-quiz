@@ -1,0 +1,6 @@
+{
+  "_note": "実験用の設定。endpoint に Google Apps Script のウェブアプリURLを入れると、回答とアンケートがスプレッドシートに記録される。空なら送信しない。",
+  "ui": "dots7",
+  "endpoint": "",
+  "studyId": "pilot-2026-12"
+}
