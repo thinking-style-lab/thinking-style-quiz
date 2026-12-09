@@ -43,7 +43,7 @@
       }
     </style>
   </defs>
-  <path class="cls-7" d="M284.3,284.1l1.11-156.62s-2.6-66.97-68.86-102.85C173.43,1.29,102.27-15.4,34.15,56.18-11.4,104.04-5.4,168.42,28.03,224.33c33.64,56.27,102.42,59.4,102.42,59.4l153.86.37Z"/>
+  <path class="cls-7" d="M284.3,284.1l1.11-156.62s-2.6-66.97-68.86-102.85C173.43,1.29,102.27-15.4,34.15,56.18-11.4,104.04-5.4,168.42,28.03,224.33s102.42,59.4,102.42,59.4l153.86.37Z"/>
   <path class="cls-7" d="M279.52,246.78l-156.62-1.11s-66.97,2.6-102.85,68.86c-23.35,43.12-40.03,114.28,31.55,182.4,47.86,45.55,112.24,39.55,168.15,6.12,56.27-33.64,59.4-102.42,59.4-102.42l.37-153.86Z"/>
   <path class="cls-7" d="M252.7,252.39l-1.11,156.62s2.6,66.97,68.86,102.85c43.12,23.35,114.28,40.03,182.4-31.55,45.55-47.86,39.55-112.24,6.12-168.15-33.64-56.27-102.42-59.4-102.42-59.4l-153.86-.37Z"/>
   <path class="cls-7" d="M256.23,282.83l156.62,1.11s66.97-2.6,102.85-68.86c23.35-43.12,40.03-114.28-31.55-182.4-47.86-45.55-112.24-39.55-168.15-6.12-56.27,33.64-59.4,102.42-59.4,102.42l-.37,153.86Z"/>
@@ -82,20 +82,14 @@
   <text class="cls-4" transform="translate(123.9 23.89) rotate(-5.84)"><tspan x="0" y="0">考</tspan></text>
   <text class="cls-4" transform="translate(143.72 22.21) rotate(3.49)"><tspan x="0" y="0">え</tspan></text>
   <text class="cls-4" transform="translate(161.35 23.41) rotate(11.11)"><tspan x="0" y="0">る</tspan></text>
-  <text/>
-  <text class="cls-4" transform="translate(351.51 513.31) rotate(14.28)"><tspan x="0" y="0">実</tspan></text>
-  <text class="cls-4" transform="translate(372.47 518.19) rotate(4.93)"><tspan x="0" y="0">体</tspan></text>
-  <text class="cls-4" transform="translate(394.1 519.58) rotate(-4.88)"><tspan x="0" y="0">が</tspan></text>
-  <text class="cls-4" transform="translate(415.7 517.24) rotate(-14.9)"><tspan x="0" y="0">あ</tspan></text>
-  <text class="cls-4" transform="translate(435.82 511.45) rotate(-24.25)"><tspan x="0" y="0">る</tspan></text>
-  <text class="cls-4" transform="translate(452.96 503.48) rotate(-32.04)"><tspan x="0" y="0">か</tspan></text>
-  <text class="cls-4" transform="translate(471.01 491.69) rotate(-39.88)"><tspan x="0" y="0">の</tspan></text>
-  <text class="cls-4" transform="translate(486.95 478.15) rotate(-47.79)"><tspan x="0" y="0">よ</tspan></text>
-  <text class="cls-4" transform="translate(499.85 463.36) rotate(-58.26)"><tspan x="0" y="0">う</tspan></text>
-  <text class="cls-4" transform="translate(508.57 449.15) rotate(-66.08)"><tspan x="0" y="0">に</tspan></text>
-  <text class="cls-4" transform="translate(516.6 430.1) rotate(-74.91)"><tspan x="0" y="0">考</tspan></text>
-  <text class="cls-4" transform="translate(521.78 409.3) rotate(-83.64)"><tspan x="0" y="0">え</tspan></text>
-  <text class="cls-4" transform="translate(523.69 390.36) rotate(-91.56)"><tspan x="0" y="0">る</tspan></text>
+  <text class="cls-4" transform="translate(414.91 517.39) rotate(-14.53)"><tspan x="0" y="0">筋</tspan></text>
+  <text class="cls-4" transform="translate(435.73 511.48) rotate(-24.22)"><tspan x="0" y="0">道</tspan></text>
+  <text class="cls-4" transform="translate(455.4 502.1) rotate(-33.13)"><tspan x="0" y="0">だ</tspan></text>
+  <text class="cls-4" transform="translate(472.17 490.8) rotate(-40.37)"><tspan x="0" y="0">て</tspan></text>
+  <text class="cls-4" transform="translate(487.54 477.59) rotate(-48.25)"><tspan x="0" y="0">て</tspan></text>
+  <text class="cls-4" transform="translate(500.6 462.31) rotate(-58.89)"><tspan x="0" y="0">考</tspan></text>
+  <text class="cls-4" transform="translate(511.29 443.58) rotate(-68.81)"><tspan x="0" y="0">え</tspan></text>
+  <text class="cls-4" transform="translate(517.96 425.78) rotate(-76.77)"><tspan x="0" y="0">る</tspan></text>
   <text class="cls-4" transform="translate(346.43 32.76) rotate(-20.62)"><tspan x="0" y="0">言</tspan></text>
   <text class="cls-4" transform="translate(365.34 26) rotate(-11.55)"><tspan x="0" y="0">葉</tspan></text>
   <text class="cls-4" transform="translate(385.12 22.29) rotate(-2.49)"><tspan x="0" y="0">で</tspan></text>
@@ -115,5 +109,5 @@
   <text class="cls-4" transform="translate(35.65 465.48) rotate(51.53)"><tspan x="0" y="0">で</tspan></text>
   <text class="cls-4" transform="translate(48.43 481.31) rotate(44.1)"><tspan x="0" y="0">考</tspan></text>
   <text class="cls-4" transform="translate(64.44 496.17) rotate(32.99)"><tspan x="0" y="0">え</tspan></text>
-  <text class="cls-4" transform="translate(80.67 506.37) rotate(23.91)"><tspan x="0" y="0">る</tspan></text>
+  <text class="cls-4" transform="translate(80.65 506.36) rotate(23.92)"><tspan x="0" y="0">る</tspan></text>
 </svg>
