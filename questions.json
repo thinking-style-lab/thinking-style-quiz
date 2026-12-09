@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "思考タイプ診断",
-    "version": "0.2.0",
+    "version": "0.3.0",
     "language": "ja",
     "totalQuestions": 60,
     "scoredQuestions": 58,
