@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- 元の図: H:\マイドライブ\ビジュアルシンカー±209_ビジュアルシンカー4タイプ図.svg（data-map-center＝軸が交わる点、data-map-reach＝±3のときの中心からの距離 を書き足した。フォントは画面側でアプリと同じものにする） -->
-<svg id="_レイヤー_1" data-name="レイヤー 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 594.06 531.9" data-map-center="267.4 264.2" data-map-reach="190">
+<!-- 元の図: H:\マイドライブ\ビジュアルシンカー±209_ビジュアルシンカー4タイプ図.svg（data-map-center＝軸が交わる点、data-map-reach＝±3のときの中心からの距離 を書き足した。viewBox は、四つ葉の中心（軸が交わる点）が図のまん中に来るように切りなおした（元は 0 0 594.06 531.9。右に余白があった）。フォントは画面側でアプリと同じものにする） -->
+<svg id="_レイヤー_1" data-name="レイヤー 1" xmlns="http://www.w3.org/2000/svg" viewBox="-10.1 -10.5 551.8 548.4" data-map-center="265.8 263.7" data-map-reach="190">
   <defs>
     <style>
       .cls-1 {
