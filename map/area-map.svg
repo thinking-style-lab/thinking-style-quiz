@@ -1,33 +1,33 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- 元の図: area-map-original.svg（右の余白を切り、フォントをアプリと同じものにしたもの） -->
-<svg id="_レイヤー_1" data-name="レイヤー 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 496 497.15" width="496" height="497.15">
+<!-- 元の図: H:\マイドライブ\ビジュアルシンカー±209_ビジュアルシンカー4タイプ図.svg（そのままコピー。フォントは画面側でアプリと同じものにする） -->
+<svg id="_レイヤー_1" data-name="レイヤー 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 594.06 531.9">
   <defs>
     <style>
       .cls-1 {
-        fill: #94ca77;
+        fill: #c0dd9a;
       }
 
       .cls-2 {
-        fill: #97bee5;
+        fill: #b1ceec;
       }
 
       .cls-3 {
-        fill: #fff;
-        opacity: .66;
-      }
-
-      .cls-4 {
-        fill: #e9b8d4;
-      }
-
-      .cls-5 {
         fill: none;
         stroke: #007097;
         stroke-miterlimit: 10;
       }
 
+      .cls-4 {
+        font-size: 16px;
+      }
+
+      .cls-4, .cls-5 {
+        fill: #007097;
+        font-family: MS-PGothic, 'MS PGothic';
+      }
+
       .cls-6 {
-        fill: #fbd97a;
+        fill: #eccce1;
       }
 
       .cls-7 {
@@ -35,51 +35,85 @@
       }
 
       .cls-8 {
-        font-size: 24px;
+        fill: #fee4ab;
       }
 
-      .cls-8, .cls-9 {
-        fill: #007097;
-        font-family: 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', 'Yu Gothic UI', 'Yu Gothic', system-ui, sans-serif;
-      }
-
-      .cls-9 {
+      .cls-5 {
         font-size: 21px;
       }
     </style>
   </defs>
-  <path class="cls-7" d="M255.24,256.36l1-142.33s-2.33-60.86-61.74-93.46C155.83-.65,92.03-15.82,30.95,49.23-9.88,92.72-4.5,151.23,25.47,202.04c30.16,51.13,91.82,53.98,91.82,53.98l137.94.34Z"/>
-  <path class="cls-7" d="M254.01,243.57l-142.33-1s-60.86,2.33-93.46,61.74c-21.22,38.66-36.38,102.46,28.67,163.54,43.49,40.84,102,35.46,152.81,5.48,51.13-30.16,53.98-91.82,53.98-91.82l.34-137.94Z"/>
-  <path class="cls-7" d="M241.62,241.48l-1,142.33s2.33,60.86,61.74,93.46c38.66,21.22,102.46,36.38,163.54-28.67,40.84-43.49,35.46-102,5.48-152.81-30.16-51.13-91.82-53.98-91.82-53.98l-137.94-.34Z"/>
-  <path class="cls-7" d="M241.81,253.58l142.33,1s60.86-2.33,93.46-61.74c21.22-38.66,36.38-102.46-28.67-163.54-43.49-40.84-102-35.46-152.81-5.48s-53.98,91.82-53.98,91.82l-.34,137.94Z"/>
-  <path class="cls-1" d="M258.21,241l128.54,1.98s54.47-1.64,84.09-55.02c19.27-34.73,33.32-92.2-24.41-147.81-38.6-37.18-90.99-32.77-136.68-6.09-45.98,26.84-48.99,82.47-48.99,82.47l-2.54,124.48Z"/>
-  <path class="cls-2" d="M257.96,256.96l-1.63,128.28s2.1,54.45,55.73,83.62c34.89,18.98,92.48,32.55,147.6-25.65,36.86-38.91,32-91.26,4.95-136.73-27.23-45.75-82.88-48.3-82.88-48.3l-123.77-1.23Z"/>
-  <path class="cls-4" d="M241.93,256.84l-128.29-1.3s-54.47,1.37-84.36,54.6c-19.45,34.63-33.78,92.03,23.68,147.93,38.42,37.37,90.83,33.22,136.65,6.77,46.11-26.61,49.4-82.22,49.4-82.22l2.93-125.78Z"/>
-  <path class="cls-6" d="M241.61,241.36l.9-127.35s-2.1-54.45-55.73-83.62C151.89,11.4,94.31-2.17,39.18,56.03,2.33,94.95,7.18,147.3,34.23,192.76c27.23,45.75,82.88,48.3,82.88,48.3l124.5.3Z"/>
-  <rect class="cls-3" x="43.55" y="105.06" width="174.15" height="72.22"/>
-  <rect class="cls-3" x="286.55" y="104.73" width="174.15" height="72.22"/>
-  <rect class="cls-3" x="302.08" y="336.25" width="137.7" height="72.22"/>
-  <rect class="cls-3" x="54.35" y="336.59" width="134.32" height="59.06"/>
-  <text class="cls-9" transform="translate(227.58 113.31)"><tspan x="0" y="0">物体</tspan></text>
-  <text class="cls-9" transform="translate(224.27 389.63)"><tspan x="0" y="0">空間</tspan></text>
-  <text class="cls-9" transform="translate(75.5 254.14)"><tspan x="0" y="0">視覚</tspan></text>
-  <text class="cls-9" transform="translate(380.87 255.98)"><tspan x="0" y="0">言語</tspan></text>
+  <path class="cls-7" d="M284.3,284.1l1.11-156.62s-2.6-66.97-68.86-102.85C173.43,1.29,102.27-15.4,34.15,56.18-11.4,104.04-5.4,168.42,28.03,224.33c33.64,56.27,102.42,59.4,102.42,59.4l153.86.37Z"/>
+  <path class="cls-7" d="M279.52,246.78l-156.62-1.11s-66.97,2.6-102.85,68.86c-23.35,43.12-40.03,114.28,31.55,182.4,47.86,45.55,112.24,39.55,168.15,6.12,56.27-33.64,59.4-102.42,59.4-102.42l.37-153.86Z"/>
+  <path class="cls-7" d="M252.7,252.39l-1.11,156.62s2.6,66.97,68.86,102.85c43.12,23.35,114.28,40.03,182.4-31.55,45.55-47.86,39.55-112.24,6.12-168.15-33.64-56.27-102.42-59.4-102.42-59.4l-153.86-.37Z"/>
+  <path class="cls-7" d="M256.23,282.83l156.62,1.11s66.97-2.6,102.85-68.86c23.35-43.12,40.03-114.28-31.55-182.4-47.86-45.55-112.24-39.55-168.15-6.12-56.27,33.64-59.4,102.42-59.4,102.42l-.37,153.86Z"/>
+  <path class="cls-1" d="M275.69,256.14l128.54,1.98s54.47-1.64,84.09-55.02c19.27-34.73,33.32-92.2-24.41-147.81-38.6-37.18-90.99-32.77-136.68-6.09-45.98,26.84-48.99,82.47-48.99,82.47l-2.54,124.48Z"/>
+  <path class="cls-2" d="M275.44,272.1l-1.63,128.28s2.1,54.45,55.73,83.62c34.89,18.98,92.48,32.55,147.6-25.65,36.86-38.91,32-91.26,4.95-136.73-27.23-45.75-82.88-48.3-82.88-48.3l-123.77-1.23Z"/>
+  <path class="cls-6" d="M259.42,271.99l-128.29-1.3s-54.47,1.37-84.36,54.6c-19.45,34.63-33.78,92.03,23.68,147.93,38.42,37.37,90.83,33.22,136.65,6.77,46.11-26.61,49.4-82.22,49.4-82.22l2.93-125.78Z"/>
+  <path class="cls-8" d="M259.09,256.5l.9-127.35s-2.1-54.45-55.73-83.62c-34.89-18.98-92.48-32.55-147.6,25.65-36.86,38.91-32,91.26-4.95,136.73,27.23,45.75,82.88,48.3,82.88,48.3l124.5.3Z"/>
+  <text class="cls-5" transform="translate(246.87 104.15)"><tspan x="0" y="0">物体</tspan></text>
+  <text class="cls-5" transform="translate(241.75 441.68)"><tspan x="0" y="0">空間</tspan></text>
+  <text class="cls-5" transform="translate(74.98 269.28)"><tspan x="0" y="0">視覚</tspan></text>
+  <text class="cls-5" transform="translate(408.25 271.13)"><tspan x="0" y="0">言語</tspan></text>
   <g>
-    <line class="cls-5" x1="245.77" y1="363.84" x2="250.95" y2="128.07"/>
-    <line class="cls-5" x1="244.24" y1="134.34" x2="251.04" y2="127.98"/>
-    <line class="cls-5" x1="256.91" y1="134.58" x2="250.56" y2="127.77"/>
-    <line class="cls-5" x1="252.39" y1="358.01" x2="245.59" y2="364.36"/>
-    <line class="cls-5" x1="239.72" y1="357.77" x2="246.07" y2="364.57"/>
+    <line class="cls-3" x1="263.25" y1="378.99" x2="268.43" y2="143.22"/>
+    <line class="cls-3" x1="261.72" y1="149.48" x2="268.53" y2="143.13"/>
+    <line class="cls-3" x1="274.4" y1="149.72" x2="268.04" y2="142.92"/>
+    <line class="cls-3" x1="269.87" y1="373.15" x2="263.07" y2="379.51"/>
+    <line class="cls-3" x1="257.2" y1="372.91" x2="263.56" y2="379.72"/>
   </g>
   <g>
-    <line class="cls-5" x1="366.68" y1="248.96" x2="130.87" y2="248.09"/>
-    <line class="cls-5" x1="137.25" y1="254.68" x2="130.77" y2="248"/>
-    <line class="cls-5" x1="137.26" y1="242.01" x2="130.57" y2="248.49"/>
-    <line class="cls-5" x1="360.73" y1="242.44" x2="367.21" y2="249.13"/>
-    <line class="cls-5" x1="360.73" y1="255.12" x2="367.41" y2="248.64"/>
+    <line class="cls-3" x1="384.17" y1="264.1" x2="148.35" y2="263.24"/>
+    <line class="cls-3" x1="154.73" y1="269.83" x2="148.25" y2="263.14"/>
+    <line class="cls-3" x1="154.74" y1="257.15" x2="148.05" y2="263.63"/>
+    <line class="cls-3" x1="378.22" y1="257.59" x2="384.69" y2="264.28"/>
+    <line class="cls-3" x1="378.21" y1="270.26" x2="384.9" y2="263.79"/>
   </g>
-  <text class="cls-8" transform="translate(51.95 138.09)"><tspan x="0" y="0">実体かのように</tspan><tspan x="44.95" y="26">考える</tspan></text>
-  <text class="cls-8" transform="translate(291.97 138.1)"><tspan x="0" y="0">言葉で描写する</tspan><tspan x="17.39" y="26">ように考える</tspan></text>
-  <text class="cls-8" transform="translate(67.19 376.38)"><tspan x="0" y="0">図で考える</tspan></text>
-  <text class="cls-8" transform="translate(311.92 368.28)"><tspan x="0" y="0">筋道立てて</tspan><tspan x="24.47" y="26">考える</tspan></text>
+  <text class="cls-4" transform="translate(24.92 161.09) rotate(-96.99)"><tspan x="0" y="0">実</tspan></text>
+  <text class="cls-4" transform="translate(22.8 141.29) rotate(-87.88)"><tspan x="0" y="0">体</tspan></text>
+  <text class="cls-4" transform="translate(23.86 121.3) rotate(-78.09)"><tspan x="0" y="0">が</tspan></text>
+  <text class="cls-4" transform="translate(28.3 101.85) rotate(-67.39)"><tspan x="0" y="0">あ</tspan></text>
+  <text class="cls-4" transform="translate(35.99 84.18) rotate(-56.09)"><tspan x="0" y="0">る</tspan></text>
+  <text class="cls-4" transform="translate(45.88 69.85) rotate(-45.95)"><tspan x="0" y="0">か</tspan></text>
+  <text class="cls-4" transform="translate(60.23 55.58) rotate(-38.33)"><tspan x="0" y="0">の</tspan></text>
+  <text class="cls-4" transform="translate(75.7 43.61) rotate(-30.57)"><tspan x="0" y="0">よ</tspan></text>
+  <text class="cls-4" transform="translate(91.21 34.58) rotate(-22.53)"><tspan x="0" y="0">う</tspan></text>
+  <text class="cls-4" transform="translate(105.35 28.66) rotate(-15.19)"><tspan x="0" y="0">に</tspan></text>
+  <text class="cls-4" transform="translate(123.9 23.89) rotate(-5.84)"><tspan x="0" y="0">考</tspan></text>
+  <text class="cls-4" transform="translate(143.72 22.21) rotate(3.49)"><tspan x="0" y="0">え</tspan></text>
+  <text class="cls-4" transform="translate(161.35 23.41) rotate(11.11)"><tspan x="0" y="0">る</tspan></text>
+  <text/>
+  <text class="cls-4" transform="translate(351.51 513.31) rotate(14.28)"><tspan x="0" y="0">実</tspan></text>
+  <text class="cls-4" transform="translate(372.47 518.19) rotate(4.93)"><tspan x="0" y="0">体</tspan></text>
+  <text class="cls-4" transform="translate(394.1 519.58) rotate(-4.88)"><tspan x="0" y="0">が</tspan></text>
+  <text class="cls-4" transform="translate(415.7 517.24) rotate(-14.9)"><tspan x="0" y="0">あ</tspan></text>
+  <text class="cls-4" transform="translate(435.82 511.45) rotate(-24.25)"><tspan x="0" y="0">る</tspan></text>
+  <text class="cls-4" transform="translate(452.96 503.48) rotate(-32.04)"><tspan x="0" y="0">か</tspan></text>
+  <text class="cls-4" transform="translate(471.01 491.69) rotate(-39.88)"><tspan x="0" y="0">の</tspan></text>
+  <text class="cls-4" transform="translate(486.95 478.15) rotate(-47.79)"><tspan x="0" y="0">よ</tspan></text>
+  <text class="cls-4" transform="translate(499.85 463.36) rotate(-58.26)"><tspan x="0" y="0">う</tspan></text>
+  <text class="cls-4" transform="translate(508.57 449.15) rotate(-66.08)"><tspan x="0" y="0">に</tspan></text>
+  <text class="cls-4" transform="translate(516.6 430.1) rotate(-74.91)"><tspan x="0" y="0">考</tspan></text>
+  <text class="cls-4" transform="translate(521.78 409.3) rotate(-83.64)"><tspan x="0" y="0">え</tspan></text>
+  <text class="cls-4" transform="translate(523.69 390.36) rotate(-91.56)"><tspan x="0" y="0">る</tspan></text>
+  <text class="cls-4" transform="translate(346.43 32.76) rotate(-20.62)"><tspan x="0" y="0">言</tspan></text>
+  <text class="cls-4" transform="translate(365.34 26) rotate(-11.55)"><tspan x="0" y="0">葉</tspan></text>
+  <text class="cls-4" transform="translate(385.12 22.29) rotate(-2.49)"><tspan x="0" y="0">で</tspan></text>
+  <text class="cls-4" transform="translate(403.9 21.67) rotate(6.33)"><tspan x="0" y="0">描</tspan></text>
+  <text class="cls-4" transform="translate(423.91 24.24) rotate(16.6)"><tspan x="0" y="0">写</tspan></text>
+  <text class="cls-4" transform="translate(443.09 30.35) rotate(27.88)"><tspan x="0" y="0">す</tspan></text>
+  <text class="cls-4" transform="translate(459.15 39.07) rotate(38.91)"><tspan x="0" y="0">る</tspan></text>
+  <text class="cls-4" transform="translate(472.58 50.31) rotate(47.49)"><tspan x="0" y="0">か</tspan></text>
+  <text class="cls-4" transform="translate(486.07 65.38) rotate(54.81)"><tspan x="0" y="0">の</tspan></text>
+  <text class="cls-4" transform="translate(497.16 81.48) rotate(63.02)"><tspan x="0" y="0">よ</tspan></text>
+  <text class="cls-4" transform="translate(505.18 97.52) rotate(71.37)"><tspan x="0" y="0">う</tspan></text>
+  <text class="cls-4" transform="translate(510.12 112.03) rotate(78.83)"><tspan x="0" y="0">に</tspan></text>
+  <text class="cls-4" transform="translate(513.57 130.86) rotate(88.09)"><tspan x="0" y="0">考</tspan></text>
+  <text class="cls-4" transform="translate(513.9 150.75) rotate(97.13)"><tspan x="0" y="0">え</tspan></text>
+  <text class="cls-4" transform="translate(511.58 168.31) rotate(104.42)"><tspan x="0" y="0">る</tspan></text>
+  <text class="cls-4" transform="translate(24.42 447.19) rotate(59.56)"><tspan x="0" y="0">図</tspan></text>
+  <text class="cls-4" transform="translate(35.65 465.48) rotate(51.53)"><tspan x="0" y="0">で</tspan></text>
+  <text class="cls-4" transform="translate(48.43 481.31) rotate(44.1)"><tspan x="0" y="0">考</tspan></text>
+  <text class="cls-4" transform="translate(64.44 496.17) rotate(32.99)"><tspan x="0" y="0">え</tspan></text>
+  <text class="cls-4" transform="translate(80.67 506.37) rotate(23.91)"><tspan x="0" y="0">る</tspan></text>
 </svg>
